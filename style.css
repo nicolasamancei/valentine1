@@ -1,0 +1,100 @@
+body {
+  margin: 0;
+  height: 100vh;
+  background: linear-gradient(#fff1e6, #ffd6e0);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: Arial;
+}
+
+.hidden {
+  display: none;
+}
+
+.envelope {
+  width: 300px;
+  height: 200px;
+  background: #ffe4ec;
+  border-radius: 10px;
+  text-align: center;
+  cursor: pointer;
+  position: relative;
+  box-shadow: 0 0 15px rgba(0,0,0,0.2);
+}
+
+.envelope p {
+  margin-top: 80px;
+  font-size: 24px;
+  color: #c94a6a;
+}
+
+.heart {
+  position: absolute;
+  top: -25px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 50px;
+}
+
+#question, #love {
+  text-align: center;
+}
+
+button {
+  padding: 15px 30px;
+  font-size: 20px;
+  margin: 20px;
+  border: none;
+  border-radius: 12px;
+  background-color: #ffb6c1;
+  cursor: pointer;
+}
+
+#love img {
+  margin-top: 20px;
+  width: 300px;
+  aspect-ratio: 1/1;
+  object-fit: cover;
+  clip-path: path("M150 270 L20 130 A80 80 0 0 1 150 60 A80 80 0 0 1 280 130 Z");
+  box-shadow: 0 0 15px rgba(0,0,0,0.3);
+}
+
+/* animație fade-in pentru pagini */
+#letter, #question, #love {
+  animation: fadeIn 1.2s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: scale(0.9); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+/* inimioare plutitoare */
+.heart-float {
+  position: fixed;
+  bottom: -20px;
+  font-size: 20px;
+  color: pink;
+  animation: floatUp 6s linear forwards;
+  pointer-events: none;
+}
+
+@keyframes floatUp {
+  from {
+    transform: translateY(0);
+    opacity: 1;
+  }
+  to {
+    transform: translateY(-110vh);
+    opacity: 0;
+  }
+}
+
+/* efect frumos pe butoane */
+button:hover {
+  transform: scale(1.1);
+  background-color: #ff8fab;
+  transition: 0.3s;
+}
+
